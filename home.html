@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .home-box {
+            background: white;
+            padding: 40px;
+            width: 320px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            margin-bottom: 25px;
+            color: #333;
+        }
+
+        a {
+            display: block;
+            margin: 15px 0;
+            padding: 12px;
+            text-decoration: none;
+            color: white;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .login-btn {
+            background-color: #28a745;
+        }
+
+        .register-btn {
+            background-color: #007bff;
+        }
+
+        a:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="home-box">
+    <h1>Welcome</h1>
+
+    <a href="/login" class="login-btn">Login</a>
+    <a href="/register" class="register-btn">Register</a>
+</div>
+
+</body>
+</html>
